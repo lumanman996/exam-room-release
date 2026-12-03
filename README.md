@@ -14,12 +14,12 @@
 
 ## 下载与安装
 
-当前版本：**v1.2.2**。请下载下表中适合你的 ZIP，不要下载 GitHub 自动生成的 **Source code**。
+当前版本：**v1.2.3**。请下载下表中适合你的 ZIP，不要下载 GitHub 自动生成的 **Source code**。
 
 | 你的电脑 | 下载安装包 | 打开方式 |
 | :--- | :--- | :--- |
-| Windows 10 / 11（64 位） | [Windows 版](https://github.com/lumanman996/exam-room-release/releases/download/v1.2.2/exam-room-tool-Windows.zip) | 完整解压到固定目录，再双击 `考场编排.exe`。 |
-| Apple 芯片 Mac（M 系列） | [Mac 版](https://github.com/lumanman996/exam-room-release/releases/download/v1.2.2/exam-room-tool-Mac.zip) | 解压，将「考场编排.app」拖到「应用程序」，再打开。 |
+| Windows 10 / 11（64 位） | [Windows 版](https://github.com/lumanman996/exam-room-release/releases/download/v1.2.3/exam-room-tool-Windows.zip) | 完整解压到固定目录，再双击 `考场编排.exe`。 |
+| Apple 芯片 Mac（M 系列） | [Mac 版](https://github.com/lumanman996/exam-room-release/releases/download/v1.2.3/exam-room-tool-Mac.zip) | 解压，将「考场编排.app」拖到「应用程序」，再打开。 |
 
 - Mac 包不支持 Intel Mac。程序未做 Windows Authenticode 签名或 Apple 公证，首次打开可能有系统提示。请先核对官方下载页和发布说明里的 SHA-256；来源不明的文件不要运行。
 - 初次使用：新建考试或载入虚构示例 → 导入资料 → 安排日程、座位与监考 → 通过检查后导出。
